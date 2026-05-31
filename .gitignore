@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+
+# User-specific files
+*.user
+
+# Executables
+*.exe
