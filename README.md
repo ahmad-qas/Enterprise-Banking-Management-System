@@ -1,68 +1,47 @@
-\# Bank Management System (C++)
+# SecureBank Management System
 
+A C++ console-based banking management system that allows administrators and authorized users to manage bank clients, perform transactions, and control user permissions.
 
+## Features
 
-\## Overview
+- User authentication and login system
+- Role-based access control (permissions)
+- Client account management
+  - Add clients
+  - Update client information
+  - Delete clients
+  - Search for clients
+- Banking transactions
+  - Deposit funds
+  - Withdraw funds
+  - View total balances
+- User management
+  - Add users
+  - Update users
+  - Delete users
+  - Search users
+- File-based data storage using text files
 
-A console-based banking application written in C++. It simulates real banking operations such as managing client accounts, deposits, withdrawals, and balance tracking using file storage.
+## Technologies
 
+- C++
+- Object-Oriented Programming (OOP)
+- File Handling
+- Data Structures (Vectors)
+- Bitwise Permission Management
 
+## Learning Outcomes
 
-\## Features
+This project demonstrates practical use of:
+- File I/O operations
+- Structs and enums
+- Data management using vectors
+- Authentication systems
+- Permission-based authorization
+- Console application development
 
-\- Add new clients
+## Data Storage
 
-\- Show all clients
-
-\- Search client by account number
-
-\- Update client information
-
-\- Delete clients
-
-\- Deposit and withdraw money
-
-\- View total balances
-
-
-
-\## Technologies Used
-
-\- C++
-
-\- File Handling (fstream)
-
-\- Vectors
-
-\- Structures and Enums
-
-\- Console-based UI
-
-
-
-\## Data Storage
-
-All client data is stored in:
-
-BankRecords.txt
-
-
-
-\### Record Format:
-
-AccountNumber#//#PinCode#//#Name#//#Phone#//#Balance
-
-\## How to Run
-
-1\. Open project in Visual Studio or compiler
-
-2\. Build solution
-
-3\. Run executable
-
-
-
-\## Author
-
-C++ learning project – Bank Management System
-
+The system stores data in text files:
+- `BankRecords.txt` for client accounts
+- `UsersFile.txt` for user accounts and permissions
